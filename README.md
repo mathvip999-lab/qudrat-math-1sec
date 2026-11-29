@@ -1,0 +1,1 @@
+# qudrat-math-1sec
