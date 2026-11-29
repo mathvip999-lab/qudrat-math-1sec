@@ -247,7 +247,6 @@
   </header>
 
   <main class="container">
-    <!-- الشاشة الرئيسية: بوابة الطالبة ولوحة المعلمة -->
     <section id="homeSection" class="grid-2">
       <div class="card">
         <h2>دخول الطالبة</h2>
@@ -275,7 +274,6 @@
       </div>
     </section>
 
-    <!-- شاشة التحدي والأسئلة -->
     <section id="quizSection" class="card hidden">
       <div class="top-bar">
         <div>
@@ -299,7 +297,6 @@
       </div>
     </section>
 
-    <!-- شاشة النتيجة النهائية للطالبة -->
     <section id="resultSection" class="card hidden">
       <h2>انتهى التحدي! 🎉</h2>
       <p id="finalSummary" style="font-size: 1.05rem; font-weight: 600;"></p>
@@ -312,7 +309,6 @@
       </div>
     </section>
 
-    <!-- لوحة تحكم المعلمة -->
     <section id="teacherSection" class="card hidden">
       <div class="top-bar">
         <h2>لوحة متابعة المعلمة</h2>
@@ -379,7 +375,6 @@
   </main>
 
   <script>
-    // رابط الربط السحابي الخاص بجدول قوقل (Apps Script Web App)
     const GOOGLE_SHEETS_WEB_APP_URL =
       "https://script.google.com/macros/s/AKfycbz7iVz2BJRHYGQoZx6f4ozd95UAp3xh9Cx3zJgmPRwCVEYtxH2jN56KnADWYpiIMAc-lQ/exec";
 
@@ -714,10 +709,10 @@
 
     function escapeHtml(str) {
       return String(str)
-        .replace(/&/g, "&")
-        .replace(/</g, "<")
-        .replace(/>/g, ">")
-        .replace(/"/g, """);
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
     }
   </script>
 </body>
